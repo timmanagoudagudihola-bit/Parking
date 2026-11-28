@@ -1,5 +1,7 @@
 vehicle = input("Enter vehicle type: ")
 hours = int(input("Enter parking hours: "))
+number= input("Enter vehicle number")
+
 
 if vehicle == "two-wheeler":
     fee = hours * 20
